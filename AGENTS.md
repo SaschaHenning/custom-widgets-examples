@@ -1,0 +1,1 @@
+/home/sascha/Code/custom-widgets-examples/.claude/shared-rules.md
