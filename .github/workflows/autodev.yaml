@@ -13,7 +13,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.DEV_PUSH_TOKEN }}
       GITHUB_USER: ${{ secrets.DEV_PUSH_USER }}
       BRANCH: dev
-    runs-on: ubuntu-20.04
+    runs-on: [self-hosted, linux]
     steps:
       - name: do-checkout
         uses: actions/checkout@v1

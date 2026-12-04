@@ -9,7 +9,7 @@ on:
 jobs:
   build-and-deploy:
     if: github.ref == 'refs/heads/dev' || github.ref == 'main'
-    runs-on: ubuntu-20.04
+    runs-on: [self-hosted, linux]
 
     steps:
       - name: Checkout repository
